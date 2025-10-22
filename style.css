@@ -1,0 +1,22 @@
+nav{
+	background-color: red;
+	
+}
+a{
+	
+	position: relative;
+	left: 1150px;
+
+
+	
+
+}
+a:link{
+	color: black;
+}
+#main{
+	height: 100vh;
+}
+.footer{
+	text-align:center ;
+}
